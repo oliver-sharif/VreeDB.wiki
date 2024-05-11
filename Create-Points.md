@@ -808,12 +808,12 @@ The body of the request should include necessary details about the point, includ
 }
 ```
 
-You can do this easily by using the Workbench tab. Click on the Workbench tab. Find the drop-down right below the green "Send" button and select `/createcollection` from the list. Go to the Input TextBox, enter the sample JSON from above, and click the Send Button to create a sample collection.
+You can do this easily by using the Workbench tab. Click on the Workbench tab. Find the drop-down right below the green "Send" button and select `/addpoint` from the list. Go to the Input TextBox, enter the sample JSON from above, and click the Send Button to create a sample collection.
 
 Here is a screenshot of the same:
 
-![Workbench Create Point Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/main/wiki/images/workbench/createpoint.png)
+![Workbench Create Point Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/main/wiki/images/workbench/addpoint.png)
 
 You can get the same thing done by using Postman. Here is the postman screenshot:
 
-![Postman Create Point Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/main/wiki/images/postman/createpoint.png)
+![Postman Create Point Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/main/wiki/images/postman/addpoint.png)
