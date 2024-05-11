@@ -1,7 +1,10 @@
 # VreeDB
-A simple, fast, no dependency, Go powered Vector Database
+
+A simple, fast, no dependency, Go powered Vector Database.
 
 VreeDB is a database project written in Go. It uses a k-d tree data structure for efficient search of nearest neighbors in a multi-dimensional space.
+
+[![VreeDB Banner](https://raw.githubusercontent.com/spookieoli/VreeDB/main/vreedb.png)](http://127.0.0.1:8080/)
 
 ## Features
 
