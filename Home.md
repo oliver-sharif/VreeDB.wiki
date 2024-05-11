@@ -57,11 +57,6 @@ Once up - you can access the UI by clicking [here](http://127.0.0.1:8080/) or by
 http://127.0.0.1:8080/
 ```
 
-
-⚠️ **Warning:** VreeDB IS IN EARLY ALPHA - DON'T USE IT IN PRODUCTION!
-
-👁️ **Sneak Peek:** Version 1.0 is just around the corner!
-
 ## Why Go?
 
 We chose Go as our primary programming language for several compelling reasons. Firstly, Go's inherent efficiency and speed make it an excellent choice for handling the high-performance demands of database operations. Its powerful runtime efficiency ensures that VreeDB can manage extensive data processing tasks swiftly, which is crucial for real-time applications.
