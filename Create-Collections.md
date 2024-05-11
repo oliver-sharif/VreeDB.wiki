@@ -22,8 +22,8 @@ You can do this easily by using the Workbench tab. Click on the Workbench tab. F
 
 Here is a screenshot of the same:
 
-![Workbench Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/12-create-good-documentation-under-wiki/wiki/images/workbench/createcollection.png)
+![Workbench Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/main/wiki/images/workbench/createcollection.png)
 
 You can get the same thing done by using Postman. Here is the postman screenshot:
 
-![Postman Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/12-create-good-documentation-under-wiki/wiki/images/postman/createcollection.png)
+![Postman Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/main/wiki/images/postman/createcollection.png)
