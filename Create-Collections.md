@@ -3,7 +3,9 @@ A **Collection** in a vector database serves as a storage unit for vectors along
 
 To initiate a new Collection, a POST request is sent to the API endpoint. This process is straightforward and can be accomplished by sending a request to the following URL:
 
-POST http://localhost:8080/createcollection
+```bash
+http://localhost:8080/createcollection
+```
 
 The body of the request should include necessary details about the collection as shown in the example below:
 
