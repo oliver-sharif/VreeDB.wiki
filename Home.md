@@ -1,5 +1,3 @@
-[![VreeDB Banner](vreedb.png)](http://127.0.0.1:8080/)
-
 # VreeDB
 A simple, fast, no dependency, Go powered Vector Database
 
