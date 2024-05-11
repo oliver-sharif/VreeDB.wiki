@@ -14,4 +14,8 @@ The body of the request should include necessary details about the collection as
     "dimensions": 784,
     "wait": true
 }
+```
 
+Here is the postman screenshot:
+
+![Postman Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/12-create-good-documentation-under-wiki/wiki/images/createcollection.png)
