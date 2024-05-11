@@ -18,12 +18,12 @@ The body of the request should include necessary details about the collection as
 }
 ```
 
-You can do this using Postman. Here is the postman screenshot:
-
-![Postman Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/12-create-good-documentation-under-wiki/wiki/images/postman/createcollection.png)
-
-You can get the same thing done by using the Workbench tab. Click on the Workbench tab. Find the drop-down right below the green "Send" button and select `/createcollection` from the list. Go to the Input TextBox, enter the sample json from above and click the Send Button to create a sample collection.
+You can do this easily by using the Workbench tab. Click on the Workbench tab. Find the drop-down right below the green "Send" button and select `/createcollection` from the list. Go to the Input TextBox, enter the sample json from above and click the Send Button to create a sample collection.
 
 Here is a screenshot of the same:
 
 ![Workbench Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/12-create-good-documentation-under-wiki/wiki/images/workbench/createcollection.png)
+
+You can get the same thing done by using Postman. Here is the postman screenshot:
+
+![Postman Create Collection Screen Grab](https://raw.githubusercontent.com/spookieoli/VreeDB/12-create-good-documentation-under-wiki/wiki/images/postman/createcollection.png)
